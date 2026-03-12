@@ -1,6 +1,6 @@
- https://bondarenkovita35-afk.github.io/lia-cv-site-postnord/
+  https://bondarenkovita35-afk.github.io/lia-cv-site-handels-main/
 
-LIA Portfolio – POSTNORD
+LIA Portfolio – HandelsBank
 
 This package contains a single portfolio project prepared for a LIA application.
 
